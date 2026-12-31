@@ -1,0 +1,150 @@
+{
+ "figures": 42,
+ "right": 41,
+ "dollar_figures": 35,
+ "overtimeproof": 34,
+ "all pay over all hours": 25,
+ "base rate": 15,
+ "off": [
+  [
+   "778.502(c)(2)",
+   316.85,
+   316.68
+  ]
+ ],
+ "made_cases": 1400,
+ "flags_on_right_program": 0,
+ "flags_when_rate_is_rounded": 0,
+ "planted": [
+  {
+   "mistake": "leaves the bonus out of the overtime rate",
+   "has_a_name": true,
+   "short": 338,
+   "found": 338,
+   "false": 0,
+   "kinds_short": 4,
+   "kinds_named_right": 4,
+   "kinds_named": 4
+  },
+  {
+   "mistake": "pays no overtime",
+   "has_a_name": true,
+   "short": 1149,
+   "found": 1149,
+   "false": 0,
+   "kinds_short": 14,
+   "kinds_named_right": 14,
+   "kinds_named": 14
+  },
+  {
+   "mistake": "uses the first job's rate for overtime",
+   "has_a_name": true,
+   "short": 484,
+   "found": 484,
+   "false": 0,
+   "kinds_short": 6,
+   "kinds_named_right": 3,
+   "kinds_named": 6
+  },
+  {
+   "mistake": "divides every salary by 40 hours",
+   "has_a_name": true,
+   "short": 100,
+   "found": 100,
+   "false": 0,
+   "kinds_short": 1,
+   "kinds_named_right": 1,
+   "kinds_named": 1
+  },
+  {
+   "mistake": "averages hours over the pay period",
+   "has_a_name": true,
+   "short": 143,
+   "found": 143,
+   "false": 0,
+   "kinds_short": 2,
+   "kinds_named_right": 1,
+   "kinds_named": 2
+  },
+  {
+   "mistake": "uses holiday pay or a flat sum up against overtime",
+   "has_a_name": true,
+   "short": 173,
+   "found": 173,
+   "false": 0,
+   "kinds_short": 2,
+   "kinds_named_right": 2,
+   "kinds_named": 2
+  },
+  {
+   "mistake": "ignores the hourly guarantee",
+   "has_a_name": true,
+   "short": 100,
+   "found": 100,
+   "false": 0,
+   "kinds_short": 1,
+   "kinds_named_right": 1,
+   "kinds_named": 1
+  },
+  {
+   "mistake": "counts a small weekend premium as overtime pay",
+   "has_a_name": true,
+   "short": 83,
+   "found": 83,
+   "false": 0,
+   "kinds_short": 1,
+   "kinds_named_right": 1,
+   "kinds_named": 1
+  },
+  {
+   "mistake": "overtime starts at 44 hours",
+   "has_a_name": false,
+   "short": 1109,
+   "found": 1109,
+   "false": 0,
+   "kinds_short": 13,
+   "kinds_named_right": 0,
+   "kinds_named": 0
+  },
+  {
+   "mistake": "part hours of overtime dropped",
+   "has_a_name": false,
+   "short": 261,
+   "found": 261,
+   "false": 0,
+   "kinds_short": 13,
+   "kinds_named_right": 0,
+   "kinds_named": 0
+  },
+  {
+   "mistake": "overtime at 1.4 times",
+   "has_a_name": false,
+   "short": 1149,
+   "found": 1149,
+   "false": 0,
+   "kinds_short": 14,
+   "kinds_named_right": 0,
+   "kinds_named": 0
+  },
+  {
+   "mistake": "regular rate cut down to whole dollars",
+   "has_a_name": false,
+   "short": 1070,
+   "found": 1070,
+   "false": 2,
+   "kinds_short": 14,
+   "kinds_named_right": 0,
+   "kinds_named": 0
+  },
+  {
+   "mistake": "overtime stops after 50 hours",
+   "has_a_name": false,
+   "short": 294,
+   "found": 294,
+   "false": 0,
+   "kinds_short": 13,
+   "kinds_named_right": 0,
+   "kinds_named": 0
+  }
+ ]
+}
